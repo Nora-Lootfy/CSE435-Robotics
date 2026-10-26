@@ -68,7 +68,7 @@ rSpeed value
 
 **Example**  
 <p style="text-align: center">
-  <img src="assets/example1.1.png" alt="lab1 example" width="400"/>
+  <img src="../assets/example1.1.png" alt="lab1 example" width="400"/>
 </p>
 
 ---
